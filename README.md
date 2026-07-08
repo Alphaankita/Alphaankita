@@ -59,7 +59,7 @@ Developed an interactive Power BI dashboard to analyze vendor performance, KPIs,
 
 ## 📫 Connect with Me
 
-* LinkedIn: linkedin.com/in/ankita-mehra17
+* LinkedIn:  https://www.linkedin.com/in/ankita-mehra17
 * Email: mehraankita722@gmail.com
 
 ---
